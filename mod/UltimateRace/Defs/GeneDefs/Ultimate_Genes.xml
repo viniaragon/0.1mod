@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Gene: +500 de metabolismo -->
+  <GeneDef>
+    <defName>Ultimate_MetabolismPlus</defName>
+    <label>metabolismo elevado</label>
+    <description>+500 de eficiência metabólica.</description>
+    <!-- Ícone (opcional). Se usar, coloque o PNG em Textures/UI/Icons/Genes/
+         e informe o caminho SEM extensão -->
+    <!-- <iconPath>UI/Icons/Genes/Ultimate_MetabolismPlus</iconPath> -->
+    <biostatMet>500</biostatMet>
+    <selectionWeight>0</selectionWeight>
+  </GeneDef>
+
+</Defs>

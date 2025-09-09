@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <XenotypeDef>
+    <defName>UltimateXenotype</defName>
+    <label>ultimate</label>
+    <description>Uma raça com metabolismo elevado.</description>
+
+    <!-- Se não quiser que passe por herança normal -->
+    <inheritable>false</inheritable>
+
+    <!-- Liste aqui os genes do xenótipo -->
+    <genes>
+      <li>Ultimate_MetabolismPlus</li>
+      <!-- adicione outros genes que quiser -->
+    </genes>
+  </XenotypeDef>
+
+</Defs>
